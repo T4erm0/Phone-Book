@@ -68,7 +68,7 @@ void create_menu() {
     case '3': // Delete
       phone_book_id = get_phone_id();
 
-      while (phone_book_id <= 1 || phone_book_id >= 10) {
+      while (phone_book_id < 0 || phone_book_id > 9) {
         printf("Enter a value between 1 and 10!\n");
         phone_book_id = get_phone_id();
         phone_book_id -= 1; // Human 1-10 to Machine 0-9
